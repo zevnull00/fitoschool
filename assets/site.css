@@ -455,5 +455,5 @@ button, input { font: inherit; }
 }
 @media (max-width: 760px) {
   .page-heading h1 { font-size: clamp(29px, 7vw, 36px); }
-  .brand-mark { width: 42px; height: 42px; flex-basis: 42px; background-size: 37px 37px; }
+  .brand-mark { width: 42px; height: 42px; flex-basis: 42px; background-size: 37px 37px; font-size: 0; line-height: 0; }
 }
